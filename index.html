@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vị Bản Làng – gia vị vùng cao Tây Bắc, mang câu chuyện bản địa đến mỗi bữa ăn." />
+  <title>Vị Bản Làng – Chạm vào hương vị, khám phá bản sắc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement">HƯƠNG VỊ TÂY BẮC · GỬI TRỌN TINH HOA BẢN ĐỊA</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Vị Bản Làng - Trang chủ">
+      <span class="brand-mark">✦</span><span>VỊ BẢN LÀNG<small>HƯƠNG VỊ TỪ NÚI RỪNG</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Trang chủ</a>
+      <a href="#story">Câu chuyện</a>
+      <a href="#culture">Văn hóa</a>
+      <a href="#products">Sản phẩm</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+    <button class="cart-button" id="openCart" aria-label="Mở giỏ hàng">Giỏ hàng <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">TINH HOA ẨM THỰC TÂY BẮC</p>
+        <h1>Chạm vào hương vị,<br><em>khám phá bản sắc</em></h1>
+        <p>Mỗi hương vị là một câu chuyện, mỗi món ăn là một nét văn hóa.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#products">Khám phá sản phẩm <span>↗</span></a><a class="text-link" href="#story">Tìm hiểu câu chuyện ↓</a></div>
+      </div>
+      <div class="hero-note">TỪ BẢN LÀNG · ĐẾN MỌI GIAN BẾP</div>
+    </section>
+
+    <section class="intro-strip">
+      <span>✦ NGUYÊN LIỆU BẢN ĐỊA</span><span>✦ HƯƠNG VỊ TRUYỀN THỐNG</span><span>✦ KẾT NỐI CỘNG ĐỒNG</span>
+    </section>
+
+    <section class="story-section section-wrap" id="story">
+      <div class="section-heading"><p class="eyebrow">CÂU CHUYỆN THƯƠNG HIỆU</p><h2>Vị Bản Làng – nơi hương vị kể chuyện</h2><p>Khám phá hành trình từ núi rừng Tây Bắc đến bàn ăn gia đình.</p></div>
+      <article class="story-row">
+        <div class="story-image"><img src="assets/section-1.webp" alt="Người phụ nữ vùng cao chuẩn bị gia vị bản địa" /></div>
+        <div class="story-copy"><span class="number">01 / GIỚI THIỆU</span><h3>Về Vị Bản Làng</h3><p>Vị Bản Làng là dự án hướng đến giới thiệu và phát triển các sản phẩm gia vị mang hương vị ẩm thực vùng cao Tây Bắc, lấy cảm hứng từ văn hóa bản địa Lào Cai.</p><p>Không chỉ mang đến những sản phẩm gia vị, chúng mình mong muốn lan tỏa câu chuyện về vùng đất, con người và những giá trị ẩm thực truyền thống đến gần hơn với người tiêu dùng hiện đại.</p><a class="under-link" href="#products">Khám phá sản phẩm <span>→</span></a></div>
+      </article>
+      <article class="story-row reverse" id="culture">
+        <div class="story-image"><img src="assets/section-2.webp" alt="Ruộng bậc thang và bản làng vùng cao Tây Bắc" /></div>
+        <div class="story-copy"><span class="number">02 / BẢN SẮC</span><h3>Khám phá văn hóa vùng cao</h3><p>Tây Bắc là vùng đất của núi rừng hùng vĩ, những bản làng truyền thống và sự đa dạng văn hóa của nhiều cộng đồng dân tộc như Tày, Thái, Mông, Dao...</p><p>Mỗi dân tộc đều có những phong tục, tập quán và nét ẩm thực riêng. Ẩm thực vùng cao thường gắn liền với nguyên liệu tự nhiên, cách chế biến truyền thống và kinh nghiệm được lưu truyền qua nhiều thế hệ.</p><a class="under-link" href="#products">Hương vị từ núi rừng <span>→</span></a></div>
+      </article>
+      <article class="story-row">
+        <div class="story-image">
+          <video class="story-video" controls preload="metadata" playsinline poster="assets/section-3.webp" aria-label="Video giới thiệu chẩm chéo và hương vị Tây Bắc">
+            <source src="assets/section-3-video.mp4" type="video/mp4" />
+            Trình duyệt của bạn không hỗ trợ phát video.
+          </video>
+        </div>
+        <div class="story-copy"><span class="number">03 / HƯƠNG VỊ ĐẶC TRƯNG</span><h3>Chẩm chéo – hương vị Tây Bắc</h3><p>Chẩm chéo là loại gia vị chấm truyền thống nổi tiếng trong ẩm thực của người Thái ở vùng Tây Bắc. Hương vị đặc trưng hòa quyện vị cay, mặn, thơm và đôi khi có cảm giác tê nhẹ.</p><p>Nguyên liệu thường gồm mắc khén, hạt dổi, ớt, tỏi, muối cùng các loại rau thơm và gia vị địa phương. Tùy từng gia đình, địa phương mà công thức có thể thay đổi.</p><a class="under-link" href="#products">Thử vị chẩm chéo <span>→</span></a></div>
+      </article>
+      <article class="story-row reverse">
+        <div class="story-image"><img src="assets/section-4.webp" alt="Gia đình quây quần bên mâm cơm truyền thống" /></div>
+        <div class="story-copy"><span class="number">04 / GIÁ TRỊ VĂN HÓA</span><h3>Giá trị văn hóa đằng sau chẩm chéo</h3><p>Chẩm chéo không chỉ đơn thuần là một loại nước chấm mà còn thể hiện sự khéo léo và kinh nghiệm ẩm thực của người dân vùng cao.</p><p>Từ những nguyên liệu quen thuộc của núi rừng, người dân đã sáng tạo nên cách kết hợp gia vị độc đáo, góp phần làm phong phú bữa ăn truyền thống.</p><a class="under-link" href="#products">Cùng gìn giữ bản sắc <span>→</span></a></div>
+      </article>
+      <article class="story-row">
+        <div class="story-image"><img src="assets/section-5.webp" alt="Gia đình thưởng thức bữa cơm cùng gia vị Vị Bản Làng" /></div>
+        <div class="story-copy"><span class="number">05 / LAN TỎA</span><h3>Lan tỏa hương vị bản địa</h3><p>Lấy cảm hứng từ những giá trị ẩm thực truyền thống, Vị Bản Làng mong muốn đưa gia vị vùng cao đến gần hơn với đời sống hiện đại.</p><p>Thông qua việc hợp tác với các hộ sản xuất địa phương, dự án hướng đến phát triển sản phẩm có nguồn gốc rõ ràng, đồng thời góp phần quảng bá văn hóa ẩm thực và tạo thêm cơ hội phát triển cho cộng đồng địa phương.</p><a class="under-link" href="#products">Chọn hương vị yêu thích <span>→</span></a></div>
+      </article>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-wrap">
+        <div class="section-heading light-heading"><p class="eyebrow">GIAN BẾP VỊ BẢN LÀNG</p><h2>Chọn hương vị bạn yêu</h2><p>Một chút gia vị, thêm trọn vẹn câu chuyện Tây Bắc trong mỗi bữa ăn.</p></div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="promise section-wrap">
+      <div class="promise-symbol">✳</div><p class="eyebrow">VỊ BẢN LÀNG</p><h2>Không chỉ là gia vị,<br><em>mà là câu chuyện của một vùng đất.</em></h2><p>Cảm ơn vì đã lựa chọn và tin dùng sản phẩm của Vị Bản Làng!</p><a class="btn btn-dark" href="#products">Mua sắm ngay <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main section-wrap">
+      <div><a class="brand footer-brand" href="#home"><span class="brand-mark">✦</span><span>VỊ BẢN LÀNG<small>HƯƠNG VỊ TỪ NÚI RỪNG</small></span></a><p class="footer-desc">Mang hương vị ẩm thực vùng cao Tây Bắc đến gần hơn với mỗi gia đình.</p></div>
+      <div><h4>Khám phá</h4><a href="#story">Câu chuyện thương hiệu</a><a href="#culture">Văn hóa vùng cao</a><a href="#products">Sản phẩm</a></div>
+      <div><h4>Hỗ trợ khách hàng</h4><a href="#products">Hướng dẫn đặt hàng</a><a href="#contact">Chính sách giao hàng</a><a href="#contact">Liên hệ hỗ trợ</a></div>
+      <div><h4>Liên hệ</h4><p>Điện thoại: 09xx xxx xxx</p><p>Email: hello@example.com</p><p>Lào Cai – Việt Nam</p></div>
+    </div>
+    <div class="copyright">© 2026 Vị Bản Làng. Chạm vào hương vị – Khám phá bản sắc.</div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Giỏ hàng">
+    <div class="drawer-head"><div><span class="eyebrow">ĐƠN HÀNG CỦA BẠN</span><h3>Giỏ hàng <span id="drawerCount">(0)</span></h3></div><button class="icon-close" id="closeCart" aria-label="Đóng">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart">Giỏ hàng đang trống.<br>Hãy chọn một chút hương vị Tây Bắc nhé!</div></div>
+    <div class="cart-bottom"><div class="total-line"><span>Tạm tính</span><strong id="cartSubtotal">0₫</strong></div><p class="shipping-hint">Phí vận chuyển sẽ được tính ở bước đặt hàng.</p><button class="btn btn-dark full-btn" id="checkoutButton">Tiến hành đặt hàng</button></div>
+  </aside>
+
+  <div class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-head"><div><span class="eyebrow">THÔNG TIN GIAO HÀNG</span><h3 id="checkoutTitle">Hoàn tất đơn hàng</h3></div><button class="icon-close" id="closeCheckout" aria-label="Đóng">×</button></div>
+    <form id="checkoutForm">
+      <label>Họ và tên<input name="name" required placeholder="Nhập họ và tên người nhận"></label>
+      <label>Số điện thoại<input name="phone" required inputmode="tel" pattern="[0-9+ .-]{9,15}" placeholder="Nhập số điện thoại"></label>
+      <label>Địa chỉ nhận hàng<textarea name="address" required rows="2" placeholder="Số nhà, đường, phường/xã, tỉnh/thành"></textarea></label>
+      <label>Phương thức giao hàng<select name="shipping" id="shippingSelect"><option value="25000">Giao hàng tiêu chuẩn – 25.000₫</option><option value="40000">Giao hàng nhanh – 40.000₫</option><option value="0">Nhận hàng trực tiếp – Miễn phí</option></select></label>
+      <label>Ghi chú (không bắt buộc)<textarea name="note" rows="2" placeholder="Lưu ý khi giao hàng..."></textarea></label>
+      <div class="checkout-summary"><div><span>Tiền hàng</span><strong id="checkoutSubtotal">0₫</strong></div><div><span>Phí vận chuyển</span><strong id="checkoutShipping">25.000₫</strong></div><div class="grand-total"><span>Tổng thanh toán</span><strong id="checkoutTotal">0₫</strong></div></div>
+      <button class="btn btn-dark full-btn" type="submit">Xác nhận đặt hàng</button>
+      <p class="demo-note">Đơn hàng demo được lưu trên trình duyệt, chưa gửi đến đơn vị vận chuyển.</p>
+    </form>
+  </div>
+
+  <div class="success-modal" id="successModal" role="dialog" aria-modal="true"><div class="success-icon">✓</div><p class="eyebrow">ĐẶT HÀNG THÀNH CÔNG</p><h3>Cảm ơn bạn đã tin chọn!</h3><p id="successMessage">Đơn hàng của bạn đã được lưu.</p><button class="btn btn-dark full-btn" id="finishOrder">Tiếp tục khám phá</button></div>
+  <script src="script.js"></script>
+</body>
+</html>
