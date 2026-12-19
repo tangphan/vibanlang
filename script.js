@@ -1,11 +1,16 @@
 const products = [
-  {id:1,name:'Chẩm chéo truyền thống',tag:'ĐẶC SẢN TÂY BẮC',price:65000,description:'Gia vị chấm đậm đà với mắc khén, hạt dổi và các loại gia vị bản địa.',image:'assets/section-3.webp'},
-  {id:2,name:'Mắc khén rừng',tag:'HƯƠNG VỊ NÚI RỪNG',price:55000,description:'Gia vị thơm đặc trưng, phù hợp cho món nướng và các món chấm.',image:'assets/section-1.webp'},
-  {id:3,name:'Hạt dổi',tag:'TINH HOA BẢN ĐỊA',price:85000,description:'Hương thơm riêng biệt, thường dùng làm gia vị tẩm ướp món ăn.',image:'assets/section-5.webp'}
+  {id:1,name:'Gia vị chấm Vị Bản (Chẩm chéo khô)',tag:'ĐẶC SẢN TÂY BẮC',price:25000,maxPrice:35000,description:'Gia vị chấm truyền thống Tây Bắc với hương thơm đậm đà của núi rừng.',image:'assets/product-cham-cheo-kho.png'},
+  {id:2,name:'Gia vị ướp Vị Núi (Chẩm chéo ướt)',tag:'HƯƠNG VỊ NÚI RỪNG',price:30000,maxPrice:40000,description:'Chẩm chéo ướt cay thơm, sẵn sàng để thưởng thức cùng các món ăn yêu thích.',image:'assets/product-cham-cheo-uot.png'},
+  {id:3,name:'Combo hai sản phẩm',tag:'TINH HOA BẢN ĐỊA',price:55000,maxPrice:65000,description:'Hộp quà kết hợp chẩm chéo khô và chẩm chéo ướt, đậm hương vị Tây Bắc.',image:'assets/product-combo-qua-tang.png'}
 ];
-let cart = JSON.parse(localStorage.getItem('vbl_cart') || '[]');
+let cart = JSON.parse(localStorage.getItem('vbl_cart') || '[]').map(item => {
+  const product = products.find(product => product.id === item.id);
+  return product ? {...product, qty:item.qty} : item;
+});
 const $ = (selector) => document.querySelector(selector);
-const money = (number) => new Intl.NumberFormat('vi-VN').format(number) + '₫';
+const numberFormat = new Intl.NumberFormat('vi-VN');
+const money = (number) => numberFormat.format(number) + '₫';
+const priceRange = (min, max) => `${numberFormat.format(min)} - ${numberFormat.format(max)}₫`;
 const saveCart = () => localStorage.setItem('vbl_cart', JSON.stringify(cart));
 
 function renderProducts(){
@@ -13,7 +18,7 @@ function renderProducts(){
     <article class="product-card">
       <img src="${p.image}" alt="${p.name}">
       <div class="product-info"><span class="product-tag">${p.tag}</span><h3>${p.name}</h3><p>${p.description}</p>
-        <div class="product-bottom"><span class="price">${money(p.price)}</span><button class="add-btn" data-add="${p.id}">+ Thêm vào giỏ</button></div>
+        <div class="product-bottom"><span class="price">${priceRange(p.price,p.maxPrice)}</span><button class="add-btn" data-add="${p.id}">+ Thêm vào giỏ</button></div>
       </div>
     </article>`).join('');
 }
